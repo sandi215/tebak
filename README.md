@@ -3,7 +3,7 @@
 **Hackathon:** Solana Perps & Prediction Markets (Solana Foundation)
 **Main track:** $100,000 — 1st $50,000 / 2nd $30,000 / 3rd $20,000
 **Build week:** 1–5 Dec 2026 · **Submit by:** 5 Dec 2026, 21:00 UTC (6 Dec 04:00 WIB)
-**Status:** 1 Dec 2026 — app BUILT and verified end-to-end on devnet (see BUILD-LOG below). `npm run build` passes; market list, quotes, buy/sell, resolve and claim all proven on-chain with the builder wallet. Seed markets + GitHub Pages deploy still to do (parent).
+**Status:** 1 Dec 2026 — app BUILT and verified end-to-end on devnet. `npm run build` passes; market list, quotes, buy/sell, resolve and claim all proven on-chain with the builder wallet. 4 seed markets live on devnet (SOL $200, BTC $90k, ETH $3k, hackathon 1,000+ builders — all end 5 Dec 12:00 UTC). Demo live at https://sandi215.github.io/tebak/ (119 live markets at last check). **Demo video (64s, English): https://sandi215.github.io/tebak/tebak-demo-64s.mp4**
 
 ## What it is
 

@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "steps": {
+    "solBalance": 4.89385352,
+    "musdcBefore": 970,
+    "createMarket": {
+      "marketId": 195308974052611,
+      "marketPda": "C2uFZGc829fgFDEovzosSEBCQEATRGHfeDZr4tijSXk3",
+      "signature": "2Jt9AY3W1k8hPEuR1wtqiavTdQjPmbGL7MRwctEBzVy8cLgRSqsYACuo1FQRDZ2PQre36crseaR6s4b4CU8TuuiD"
+    },
+    "marketState": {
+      "name": "Tebak smoke test: SOL di atas $200 akhir Des 2026?",
+      "resolved": false,
+      "endTs": "1795940107",
+      "reserveYes": "2814749758263652062808",
+      "reserveNo": "2814749767106560342443",
+      "lZero": "117608524671105050384",
+      "yesMint": "6yjdb68wXWQBHrN9rRsLCa1aoJtcySGXq6b2oJNESjQT",
+      "noMint": "7CVMZuvXA31jxZ44144yzJpfgAJSscMVXBjzKx4zj64T",
+      "vault": "G9jF2DEKyS7vWFTywtDqS5nznSHVQFKo59v7Z5ihQcVf"
+    },
+    "swap": {
+      "signature": "4GZaCPnvE5oWy5bFRoCzaWe8cj3MrWsfFCLCPaUucqqMfMSjbPdV7d6RkchYHaGTTJhRPdho1bz4AQKPPahf9LRA",
+      "amountUsdc": 5,
+      "quotedOutMicro": 14999999.96852721,
+      "minOutMicro": 7499999
+    },
+    "balancesAfter": {
+      "yes": 8.626529,
+      "musdc": 955.05
+    }
+  },
+  "marketPda": "C2uFZGc829fgFDEovzosSEBCQEATRGHfeDZr4tijSXk3",
+  "marketId": 195308974052611
+}

@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "steps": {
+    "createMarket": {
+      "marketId": 198308563705870,
+      "marketPda": "FitMB3fmALxhcRbrqa1J4p6WgLXCDw5NTvNqABStRMUy",
+      "signature": "5vwfswJn6o7YDAh7YftSv1WLeMbpcrp6FnkrcYgSpu73wmMcPv7qJab3ga1NdZhanuZFuLJneJ36ug6xNy8FpcPD"
+    },
+    "buy": {
+      "signature": "3xX8BK9JzETuUdaSMgkbGKAHY79WrFfMKBo4grxVTE7XvRTD9W2GZwyb1jdfS5N2NHG96BCme15wb918USKd6AHU",
+      "quotedOut": 3.7014270293248064
+    },
+    "yesAfterBuy": 3.701151,
+    "sell": {
+      "signature": "2UZc6rdE7AFDF8aKnTyaSeZGCh2RMUCod2zCuH5LUwBqPhtUDR61RvP7V9qUmRx2JV8G7vpUgfMfFuR5K2f33yCs",
+      "amountYes": 1.8505755,
+      "quotedUsdc": 1.0404260782546417
+    },
+    "afterSell": {
+      "yes": 1.850576,
+      "musdc": 944.067051
+    },
+    "resolve": {
+      "signature": "3ppyX7m89N35bBymvaR9HMDki8gMukYZiiFGX8gP7sEw6meCMitANMiLMYBqdzEHF7KnVuVQHdp9p2mqAxdP6YN7",
+      "side": "yes"
+    },
+    "resolvedState": {
+      "resolved": true,
+      "winningSide": 1
+    },
+    "claim": {
+      "signature": "4C5ybErnRUmxoKWDfDtMNYfqQRHzLpYMnuF7aQJXm2ZiEjsNBVzCHMAmaguDPB5rFbKuqq9qWTuKPFEMMPqFumZU"
+    },
+    "claimResult": {
+      "musdcBefore": 944.067051,
+      "musdcAfter": 945.917627,
+      "yesAfter": 0
+    }
+  },
+  "marketPda": "FitMB3fmALxhcRbrqa1J4p6WgLXCDw5NTvNqABStRMUy"
+}

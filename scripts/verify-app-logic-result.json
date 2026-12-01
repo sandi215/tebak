@@ -1,0 +1,76 @@
+{
+  "ok": true,
+  "checks": {
+    "builderBalances": {
+      "sol": 4.85548948,
+      "musdc": 955.05
+    },
+    "marketList": {
+      "total": 1980,
+      "live": 116,
+      "resolvedOrExpired": 1864
+    },
+    "liveSample": [
+      {
+        "pda": "1cV3BwchMbUg65hRRLTEviAWFRzARz5G4CEAwfiX6a9",
+        "question": "MSFTx above $500 at Dec 4 21:00 UTC?",
+        "yesPrice": 0.6375941356919919,
+        "secondsLeft": 328420
+      },
+      {
+        "pda": "DRreKA8VUpGsKhJfgAkN4v4Zs2YPYRHaxz18e4yQXWo",
+        "question": "Will SOL close above $322 on Nov 29, 2026?",
+        "yesPrice": 0.990000000000073,
+        "secondsLeft": 140892
+      },
+      {
+        "pda": "WB5nBzfiX4HyhMQfAoq6zdxRhsr5ohUoHfU6a6GWMcj",
+        "question": "Florian Wirtz→Liverpool?",
+        "yesPrice": 0.2804611718596879,
+        "secondsLeft": 2460101
+      },
+      {
+        "pda": "XQc1Tv9EbnV2PKS5FsMqkMekyknPN5iFULLcKozQSnN",
+        "question": "HRG NBA OKC@BKN 1130 W",
+        "yesPrice": 0.5765955159819265,
+        "secondsLeft": 6220
+      },
+      {
+        "pda": "isZb8kZ7LCrXj5sLgZwhGLFN3iSDrxD81xrTHp7ZnNs",
+        "question": "RAIN:USW00094728:20261214-20261216:GE250:T1797224399",
+        "yesPrice": 0.5000000010000096,
+        "secondsLeft": 1134819
+      }
+    ],
+    "smokeMarket": {
+      "question": "Tebak smoke test: SOL di atas $200 akhir Des 2026?",
+      "yesPriceAtMidWindow": 0.6347046857473753,
+      "lEff": 17722075.884677447,
+      "buy2Usdc": {
+        "expectedOut": 2.946046954747635,
+        "minOutMicro": 1473023,
+        "priceAfter": 0.6951760647773838,
+        "priceImpactPct": 9.527482684140342
+      },
+      "sell2Yes": {
+        "expectedOutUsdc": 1.285026988810234,
+        "minOutMicro": 642513
+      }
+    },
+    "faucet": {
+      "httpStatus": 200,
+      "body": {
+        "ok": true,
+        "signature": "3dx5h4spNtzcKNXQP6P2yavhJY6AXavZvdtpNWh5s4sFXJkL5mvKBC3Tz4yk5p9PC1evdCyJKjgB93LcsQ5hH4Fo",
+        "amount": 1000,
+        "sol": 0,
+        "solSkipped": "reserve"
+      },
+      "wallet": "FXrXUUexYdP7ETjJw9tpPKWTKHGVUkr3rfiAKp6n797P",
+      "verifiedBalances": {
+        "sol": 0,
+        "musdc": 1000
+      }
+    }
+  }
+}

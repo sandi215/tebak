@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+# Devnet-only keypairs — NEVER commit. Builder keys live outside the repo.
+*-wallet.json
+devnet-wallet.json
+.env
